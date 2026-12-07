@@ -1,15 +1,15 @@
 {
-    "version":  "1.16.0",
+    "version":  "1.17.1",
     "date":  "2026-12-07",
-    "notes":  "Windows 版可以按「立即更新」自動更新，不用再手動換檔案",
+    "notes":  "待辦不用綁日期，可自己建立分類、點分類只看那一類，提醒可設可不設；點日期顯示當天記事",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "c4b208bd99a0e3480d4f363d03902d0e5b3dd8d86b65195008f644aeea9df1bc",
-                "size":  103152
+                "sha256":  "2c5144236def3ad6728c684e277a731c1b9d6782c545a7d8a5f8996b8d94a2aa",
+                "size":  111344
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "2c521f0ecf1e1b487bf5dc6440ce04aada3d888f8de93cef5c2d70e63ce6b6ad",
-                "size":  1309696
+                "sha256":  "534f7d79a96b3ff3a70d86c13b2be58b76b2ee61dc5d625ec6730fd5f5ea4239",
+                "size":  1327616
             }
 }
