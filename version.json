@@ -1,15 +1,15 @@
 {
-    "version":  "1.18.0",
+    "version":  "1.19.4",
     "date":  "2026-12-07",
-    "notes":  "記事可以自己新增分類；修正開啟後第一次修改沒有馬上同步的問題",
+    "notes":  "待辦可以自己排順序（按住 ⠿ 拖曳，或在「管理待辦」用 ↑ ↓），可一次選取多項刪除；分類管理按鈕一直看得到；點日期顯示當天記事",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "673e6c05f7a6347d4a48a619b672efdfde9c2ce25519f62efe5b5278eda41dbf",
-                "size":  111344
+                "sha256":  "5569db3950286ad9d70b18a98d2de6c26cde181f9cd7c4455f55e65fad7c526b",
+                "size":  115440
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "bad47b7070e2b612bb5e5bd6d10ec09fdead25f5c8adaf2871e1337cd3458a35",
-                "size":  1331200
+                "sha256":  "b0dfe3b793fd1b8eddf1933801dfb115a55752231a9db9e85ffe636b5c29e187",
+                "size":  1345536
             }
 }
