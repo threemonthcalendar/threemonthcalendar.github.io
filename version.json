@@ -1,5 +1,15 @@
 {
-    "version":  "1.15.0",
+    "version":  "1.16.0",
     "date":  "2026-12-07",
-    "notes":  "App 會自動檢查新版並提示到官網下載"
+    "notes":  "Windows 版可以按「立即更新」自動更新，不用再手動換檔案",
+    "apk":  {
+                "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
+                "sha256":  "c4b208bd99a0e3480d4f363d03902d0e5b3dd8d86b65195008f644aeea9df1bc",
+                "size":  103152
+            },
+    "exe":  {
+                "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
+                "sha256":  "2c521f0ecf1e1b487bf5dc6440ce04aada3d888f8de93cef5c2d70e63ce6b6ad",
+                "size":  1309696
+            }
 }
