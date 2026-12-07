@@ -1,15 +1,15 @@
 {
-    "version":  "1.17.1",
+    "version":  "1.18.0",
     "date":  "2026-12-07",
-    "notes":  "待辦不用綁日期，可自己建立分類、點分類只看那一類，提醒可設可不設；點日期顯示當天記事",
+    "notes":  "記事可以自己新增分類；修正開啟後第一次修改沒有馬上同步的問題",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "2c5144236def3ad6728c684e277a731c1b9d6782c545a7d8a5f8996b8d94a2aa",
+                "sha256":  "673e6c05f7a6347d4a48a619b672efdfde9c2ce25519f62efe5b5278eda41dbf",
                 "size":  111344
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "534f7d79a96b3ff3a70d86c13b2be58b76b2ee61dc5d625ec6730fd5f5ea4239",
-                "size":  1327616
+                "sha256":  "bad47b7070e2b612bb5e5bd6d10ec09fdead25f5c8adaf2871e1337cd3458a35",
+                "size":  1331200
             }
 }
