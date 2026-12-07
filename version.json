@@ -1,15 +1,15 @@
 {
-    "version":  "1.20.0",
+    "version":  "1.20.1",
     "date":  "2026-12-07",
-    "notes":  "月曆和面板中間有可拖曳的分隔線：電腦與橫放單月左右拖調整面板寬度（連點兩下恢復預設）；手機與直立時拉下方面板的把手上下調整高度，月曆自動縮在上方。",
+    "notes":  "Windows 版移動或調整視窗大小後馬上記住（直接關機、重新開機也不會忘）；最小化後關閉也記得原本是最大化。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "9dc3496f82c8458887955908c873458ef9e95cf4861146cfb6cf879aebfb4004",
+                "sha256":  "aecaf695271500f03efacb961503fd09bd55079cb35e2e40cc56587cfda223ce",
                 "size":  115440
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "2c6518d7be39d219dbc28cdc101461b7477259239a07bd53527342d66b7dff59",
-                "size":  1351168
+                "sha256":  "56eccbf361507154ad99f6d05ca37f314313c8036e16183f7283dcd838d6f6bd",
+                "size":  1352192
             }
 }
