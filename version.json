@@ -1,15 +1,15 @@
 {
-    "version":  "1.19.4",
+    "version":  "1.20.0",
     "date":  "2026-12-07",
-    "notes":  "待辦可以自己排順序（按住 ⠿ 拖曳，或在「管理待辦」用 ↑ ↓），可一次選取多項刪除；分類管理按鈕一直看得到；點日期顯示當天記事",
+    "notes":  "月曆和面板中間有可拖曳的分隔線：電腦與橫放單月左右拖調整面板寬度（連點兩下恢復預設）；手機與直立時拉下方面板的把手上下調整高度，月曆自動縮在上方。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "5569db3950286ad9d70b18a98d2de6c26cde181f9cd7c4455f55e65fad7c526b",
+                "sha256":  "9dc3496f82c8458887955908c873458ef9e95cf4861146cfb6cf879aebfb4004",
                 "size":  115440
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "b0dfe3b793fd1b8eddf1933801dfb115a55752231a9db9e85ffe636b5c29e187",
-                "size":  1345536
+                "sha256":  "2c6518d7be39d219dbc28cdc101461b7477259239a07bd53527342d66b7dff59",
+                "size":  1351168
             }
 }
