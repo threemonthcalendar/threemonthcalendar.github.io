@@ -1,15 +1,15 @@
 {
-    "version":  "1.30.0",
+    "version":  "1.30.2",
     "date":  "2026-12-09",
-    "notes":  "上方時鐘旁顯示現在溫度（每 15 分鐘更新，晚上晴天顯示月亮）；日曆格子仍是當天預報的最高／最低溫。",
+    "notes":  "拿掉橫式月份上緣的線圈裝飾，畫面更簡潔。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "b02d40a9248e36da52b5467684028d78851c438a346eae1eae7d38c8049316b3",
+                "sha256":  "108a51ce4ae19b96014213751d47178a5d0d2d4da721f6e9a53185955de3812a",
                 "size":  140016
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "e847a099313e486ad361f5bfc4bcf549bf92f5ab06cc95d3e9948a5cf671ac87",
-                "size":  1433600
+                "sha256":  "7d384efb3317b394823a6a5c07f96854f6f7ff43ef57cfbd2bd570230b4ffc16",
+                "size":  1428480
             }
 }
