@@ -1,15 +1,15 @@
 {
-    "version":  "1.22.0",
+    "version":  "1.26.2",
     "date":  "2026-12-08",
-    "notes":  "記事也能分類顯示；選「全部」時依分類排序；記事、待辦、記帳各有 🔍 搜尋。",
+    "notes":  "頂列有大時鐘；⏰ 鬧鐘可設多個（重複、貪睡）；⏳ 計時器可同時好幾個，「▶ 全部開始」同步開始，常用時間可自訂；Windows 版縮小也會準時響並跳到最前面。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "023c6b66d7e6b9878699232a34f6e6c03d2fb173fa86be150c81fe1fabdb2efe",
-                "size":  119536
+                "sha256":  "c162db654cf5ee83e990ba03d1be88a5fb63b283ba282a3b138428254293d93c",
+                "size":  131824
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "d0be3af6533fbc2cdaadc049f269d4db4edb8aef674449a27f30f5f7919c365e",
-                "size":  1369600
+                "sha256":  "4e14680721495883a90fbbcc9bbba1acd17227ae6ab3008aa066195d604fabfe",
+                "size":  1412096
             }
 }
