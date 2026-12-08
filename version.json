@@ -1,15 +1,15 @@
 {
-    "version":  "1.26.2",
+    "version":  "1.29.0",
     "date":  "2026-12-08",
-    "notes":  "頂列有大時鐘；⏰ 鬧鐘可設多個（重複、貪睡）；⏳ 計時器可同時好幾個，「▶ 全部開始」同步開始，常用時間可自訂；Windows 版縮小也會準時響並跳到最前面。",
+    "notes":  "計時器「組合」：同時（例如蒸沙拉 25, 30, 40）或依序（例如煮水餃 5, 5, 2, 1, 1），每個組合旁有「▶ 開始」；依序中寫 0 代表暫停，等你按 ▶ 才繼續；鬧鐘、計時器、組合與常用時間加入雲端同步，每台都會響。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "c162db654cf5ee83e990ba03d1be88a5fb63b283ba282a3b138428254293d93c",
-                "size":  131824
+                "sha256":  "6efda811f44576ef07ecf0b83bb54387b8b377ce3071e9dd1f1685d11bca7816",
+                "size":  140016
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "4e14680721495883a90fbbcc9bbba1acd17227ae6ab3008aa066195d604fabfe",
-                "size":  1412096
+                "sha256":  "cf3c364c15f3e5a3f1c5d1dd021849c216414989df1aacd73dc4ef0c8ec9251f",
+                "size":  1432064
             }
 }
