@@ -1,15 +1,15 @@
 {
-    "version":  "1.21.2",
+    "version":  "1.22.0",
     "date":  "2026-12-08",
-    "notes":  "記帳也有分類（像待辦），點分類只看那一類的收支；記帳與記事的範圍多了「自訂」，可自己選起訖日期。",
+    "notes":  "記事也能分類顯示；選「全部」時依分類排序；記事、待辦、記帳各有 🔍 搜尋。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "5bd3c257b2148fe20b5e7d0b91dffafd0de84bca82efa313242522fbe4e5c07d",
+                "sha256":  "023c6b66d7e6b9878699232a34f6e6c03d2fb173fa86be150c81fe1fabdb2efe",
                 "size":  119536
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "e0a8a71d378ae363c9fa200fb72bc1d6e3b32dba58bd5fd9567d5eb6ac7a9af1",
-                "size":  1361920
+                "sha256":  "d0be3af6533fbc2cdaadc049f269d4db4edb8aef674449a27f30f5f7919c365e",
+                "size":  1369600
             }
 }
