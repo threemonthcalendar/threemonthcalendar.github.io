@@ -1,15 +1,15 @@
 {
-    "version":  "1.29.0",
-    "date":  "2026-12-08",
-    "notes":  "計時器「組合」：同時（例如蒸沙拉 25, 30, 40）或依序（例如煮水餃 5, 5, 2, 1, 1），每個組合旁有「▶ 開始」；依序中寫 0 代表暫停，等你按 ▶ 才繼續；鬧鐘、計時器、組合與常用時間加入雲端同步，每台都會響。",
+    "version":  "1.30.0",
+    "date":  "2026-12-09",
+    "notes":  "上方時鐘旁顯示現在溫度（每 15 分鐘更新，晚上晴天顯示月亮）；日曆格子仍是當天預報的最高／最低溫。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "6efda811f44576ef07ecf0b83bb54387b8b377ce3071e9dd1f1685d11bca7816",
+                "sha256":  "b02d40a9248e36da52b5467684028d78851c438a346eae1eae7d38c8049316b3",
                 "size":  140016
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "cf3c364c15f3e5a3f1c5d1dd021849c216414989df1aacd73dc4ef0c8ec9251f",
-                "size":  1432064
+                "sha256":  "e847a099313e486ad361f5bfc4bcf549bf92f5ab06cc95d3e9948a5cf671ac87",
+                "size":  1433600
             }
 }
