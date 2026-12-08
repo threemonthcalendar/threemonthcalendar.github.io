@@ -1,15 +1,15 @@
 {
-    "version":  "1.20.1",
-    "date":  "2026-12-07",
-    "notes":  "Windows 版移動或調整視窗大小後馬上記住（直接關機、重新開機也不會忘）；最小化後關閉也記得原本是最大化。",
+    "version":  "1.21.2",
+    "date":  "2026-12-08",
+    "notes":  "記帳也有分類（像待辦），點分類只看那一類的收支；記帳與記事的範圍多了「自訂」，可自己選起訖日期。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "aecaf695271500f03efacb961503fd09bd55079cb35e2e40cc56587cfda223ce",
-                "size":  115440
+                "sha256":  "5bd3c257b2148fe20b5e7d0b91dffafd0de84bca82efa313242522fbe4e5c07d",
+                "size":  119536
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "56eccbf361507154ad99f6d05ca37f314313c8036e16183f7283dcd838d6f6bd",
-                "size":  1352192
+                "sha256":  "e0a8a71d378ae363c9fa200fb72bc1d6e3b32dba58bd5fd9567d5eb6ac7a9af1",
+                "size":  1361920
             }
 }
