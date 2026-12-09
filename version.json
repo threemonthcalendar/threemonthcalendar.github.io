@@ -1,15 +1,15 @@
 {
-    "version":  "1.30.2",
+    "version":  "1.31.1",
     "date":  "2026-12-09",
-    "notes":  "拿掉橫式月份上緣的線圈裝飾，畫面更簡潔。",
+    "notes":  "鬧鐘可以分組（例如辦公、休假、餵貓），每組可整組啟用或停用；勾「作息」的分組同時只開一組，上方一鍵切換。一個鬧鐘可放在好幾組共用。分組會雲端同步。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "108a51ce4ae19b96014213751d47178a5d0d2d4da721f6e9a53185955de3812a",
-                "size":  140016
+                "sha256":  "d259e26d565f485bebecb7dce1563e24dbe678c8c5167b3ee128940f5e21f36d",
+                "size":  144112
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "7d384efb3317b394823a6a5c07f96854f6f7ff43ef57cfbd2bd570230b4ffc16",
-                "size":  1428480
+                "sha256":  "2311daa580cbcae5be292ad0e2609e3a080e7b48fcba1ab5ad7d70239e47f95b",
+                "size":  1444352
             }
 }
