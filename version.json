@@ -1,15 +1,15 @@
 {
-    "version":  "1.32.1",
+    "version":  "1.32.2",
     "date":  "2026-12-09",
-    "notes":  "手機直式也會顯示時鐘、現在溫度和鬧鐘鈕；設定鬧鐘時間改用「上午／下午、時、分」選單，看得出上下午。",
+    "notes":  "手機單月直式改成月份在左邊（跟電腦版一樣），跟橫式（月份在上面）分得出來。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "686eba8ae4bbcb1d5b4ddac486e272c1b9ab8dc8b3009fd3d4ba2ec98fdad4e8",
-                "size":  144112
+                "sha256":  "3ce919bbda638bca1c2a4d4c276dbeb0af93e02c7c230f506b4c7fb36c60c83f",
+                "size":  148208
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "b83ef987cd9ce5aaf0784e236f6187b44af72b5b6b8a81d670d6d98ec3353dee",
-                "size":  1446400
+                "sha256":  "0f0d13241a4bc8eb901293849ab2cf3dcdbb8327045c9bc77c5504d01c578ace",
+                "size":  1446912
             }
 }
