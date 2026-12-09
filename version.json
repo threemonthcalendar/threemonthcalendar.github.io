@@ -1,15 +1,15 @@
 {
-    "version":  "1.31.1",
+    "version":  "1.32.0",
     "date":  "2026-12-09",
-    "notes":  "鬧鐘可以分組（例如辦公、休假、餵貓），每組可整組啟用或停用；勾「作息」的分組同時只開一組，上方一鍵切換。一個鬧鐘可放在好幾組共用。分組會雲端同步。",
+    "notes":  "Android：App 關著時，鬧鐘和計時器改用鬧鐘鈴聲，一直響到按「停止」（最長 5 分鐘），可貪睡 5 分鐘；設定裡的「提醒響法」選「像鬧鐘」，記事和待辦的提醒也會這樣響。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "d259e26d565f485bebecb7dce1563e24dbe678c8c5167b3ee128940f5e21f36d",
+                "sha256":  "cc27825394970b6a18de5d1d7148ec4097b68834fe86807d7be56bff11b16c35",
                 "size":  144112
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "2311daa580cbcae5be292ad0e2609e3a080e7b48fcba1ab5ad7d70239e47f95b",
-                "size":  1444352
+                "sha256":  "6279ec60751038639598408b24ebcf397c76e50e024b7e104ec6daff6faee342",
+                "size":  1445888
             }
 }
