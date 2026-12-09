@@ -1,15 +1,15 @@
 {
-    "version":  "1.33.0",
+    "version":  "1.33.1",
     "date":  "2026-12-09",
-    "notes":  "鬧鐘新增「貪睡蟲」：設開始、結束時間與每隔幾分鐘，期間自動一直響；響的時候可按「起床了，今天不再響」。",
+    "notes":  "貪睡蟲的「今天不再響」改成要按住 2 秒才生效，避免半睡半醒時誤觸；Android 通知上的這個按鈕會先打開 App 再確認。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "e2d7d76139fa7ca3aae9322c77c9115eb40820cf55c2500aed9dbfeccf88892c",
+                "sha256":  "48e2f1afa1739ea8f0c6f7eedb9525f21b896f3e47208dc827c0f41aff13b14e",
                 "size":  148208
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "442b0d98afc33d9a385aa9093c2dbc37db378d8aad694bc4bd5a672c100de401",
-                "size":  1453568
+                "sha256":  "d4d4ae04a8bc7e6ee6bb8d2b8c72979082094e44d54cfb2ba26babd2a0b17c40",
+                "size":  1455616
             }
 }
