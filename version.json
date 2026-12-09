@@ -1,15 +1,15 @@
 {
-    "version":  "1.32.0",
+    "version":  "1.32.1",
     "date":  "2026-12-09",
-    "notes":  "Android：App 關著時，鬧鐘和計時器改用鬧鐘鈴聲，一直響到按「停止」（最長 5 分鐘），可貪睡 5 分鐘；設定裡的「提醒響法」選「像鬧鐘」，記事和待辦的提醒也會這樣響。",
+    "notes":  "手機直式也會顯示時鐘、現在溫度和鬧鐘鈕；設定鬧鐘時間改用「上午／下午、時、分」選單，看得出上下午。",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "cc27825394970b6a18de5d1d7148ec4097b68834fe86807d7be56bff11b16c35",
+                "sha256":  "686eba8ae4bbcb1d5b4ddac486e272c1b9ab8dc8b3009fd3d4ba2ec98fdad4e8",
                 "size":  144112
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "6279ec60751038639598408b24ebcf397c76e50e024b7e104ec6daff6faee342",
-                "size":  1445888
+                "sha256":  "b83ef987cd9ce5aaf0784e236f6187b44af72b5b6b8a81d670d6d98ec3353dee",
+                "size":  1446400
             }
 }
