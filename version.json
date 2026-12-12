@@ -1,15 +1,15 @@
 {
-    "version":  "1.34.0",
-    "date":  "2026-12-10",
-    "notes":  "多台裝置不再一起響：鬧鐘可選「在哪裡響」（新鬧鐘預設只在設定的那台），計時器只在按開始的那台響；裝置名稱可在設定的雲端同步裡修改。所有裝置都更新後才有效。",
+    "version":  "1.35.0",
+    "date":  "2026-12-12",
+    "notes":  "計時器可以拖曳排順序；分類管理改成拖曳排序",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "5bc5d82d101cd847e4a5dea4d24d26bb4b2c81005e237d8d2e2b01cd3525ad0e",
+                "sha256":  "03291e6b85d3d212dc1b36a25a5edc82e1e9072ae47b3f75374a89cb04b512ed",
                 "size":  152304
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "391ab17d15203a47d5b7602558b73513fa5e7d904104ec2e11ce6cee73c34a38",
-                "size":  1462272
+                "sha256":  "2f3eaa8e118ea670d7603c6ba6301ed549c7e5e88267f46b8bc9fadbce30fc0e",
+                "size":  1465856
             }
 }
