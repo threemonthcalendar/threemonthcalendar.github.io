@@ -1,15 +1,15 @@
 {
-    "version":  "1.35.1",
+    "version":  "1.36.0",
     "date":  "2026-12-12",
-    "notes":  "計時器組合可以拖曳排順序；記事分類（含內建）可以拖曳排序",
+    "notes":  "鬧鐘分組可以拖曳排順序",
     "apk":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.apk",
-                "sha256":  "a698388277782ddf28f8a1e471c1d5cc72087d0b34f97e699a176d5db12cc385",
+                "sha256":  "eb18dd45670bbeccbd242e9f7f0b14ae35735245525f34778b0eb6aa87b37619",
                 "size":  152304
             },
     "exe":  {
                 "url":  "https://threemonthcalendar.github.io/download/three-month-calendar.exe",
-                "sha256":  "dd037bce321d8c6d0a75e776b02e7ea5da3984454af4556796e789bca1fbebfc",
-                "size":  1468928
+                "sha256":  "c9ff330c87c7b7a06041f6352774ede1a103301c7ba104da9f8631101867eaee",
+                "size":  1469952
             }
 }
