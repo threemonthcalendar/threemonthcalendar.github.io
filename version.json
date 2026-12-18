@@ -1,15 +1,15 @@
 {
-    "version":  "1.44.7",
+    "version":  "1.44.9",
     "date":  "2026-12-18",
-    "notes":  "記事的提醒、待辦的鬧鐘也能選「在哪裡響」（有兩台以上裝置時，在編輯視窗裡選），例如只讓手機響、電腦不響。（還沒裝 1.43 以上的請到下載頁用受邀的 email 登入、手動下載安裝一次；之後按「立即更新」就會自己更新）",
+    "notes":  "忘了開雲端同步、登入失效、或好一陣子沒同步成功時，畫面最上方會提醒，按一下就能開啟或重新同步。網頁版第一次打開會問要不要開同步，按一下就用登入網站的 email 開啟。網頁版開啟更快。（還沒裝 1.43 以上的請到下載頁用受邀的 email 登入、手動下載安裝一次；之後按「立即更新」就會自己更新）",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "cc27c8e938dbbe586af186443ed786532772dd87cc3d3acbc744a2c60bec134f",
-                "size":  164659
+                "sha256":  "96968a8831f3e6e00f5eb52a9230ee028b0353c9f3b3c5e954249c729856116d",
+                "size":  168755
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "2c7ca8d36b64f9807226c6d0628ae08703854cfbbf9a2aca98f53875cd32ffdb",
-                "size":  1503744
+                "sha256":  "6c661692f244e97d7f002d6a13c31c34cf64264284b2eba351c2d3535862832e",
+                "size":  1507328
             }
 }
