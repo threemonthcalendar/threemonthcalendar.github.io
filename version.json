@@ -1,15 +1,15 @@
 {
-    "version":  "1.46.9",
+    "version":  "1.46.11",
     "date":  "2026-12-18",
-    "notes":  "日記一天可以寫好幾篇；「＋」永遠是空白的新一篇，可以補寫以前、預存以後",
+    "notes":  "行事曆 .ics 匯入／匯出支援 Google、Outlook、Apple，並加上「📖 操作教學」",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "bf88bf2b0e6eb8d628e003ae9f302ae4791d97dec66b176d0d762c827c9dca41",
+                "sha256":  "952b9798b2d2fd14d8e32036e4226ba764224654b63c761750a654eab6a128d2",
                 "size":  197427
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "27a03def15b231f55a5e545c1b1b7f2b8ecc5d9f39c86c388ed1081aaa8885ab",
-                "size":  1595904
+                "sha256":  "8c0a7770a3d92a33c3454591604a3499e3ddd5a42eadf9a4a6e46892a77215c8",
+                "size":  1590272
             }
 }
