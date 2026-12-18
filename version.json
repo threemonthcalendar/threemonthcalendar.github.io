@@ -2,11 +2,6 @@
     "version":  "1.46.16",
     "date":  "2026-12-19",
     "notes":  "日記翻頁不再卡住（前一頁、後一頁按了沒反應的問題）",
-    "apk":  {
-                "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "fea59db70d85445ba9f065c88237c7eb4ca1ae146f4d5aa5a6ad069367edac4e",
-                "size":  201523
-            },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
                 "sha256":  "08cddcc0d6d68a5a3ad99bea109735f2df50b794d9856f1dd97f534500b2798f",
