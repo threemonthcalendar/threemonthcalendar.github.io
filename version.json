@@ -11,5 +11,8 @@
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
                 "sha256":  "6d75cd850983e37d1303e5aa21dd8c05b3de427acee2483e749b522c20576f08",
                 "size":  1471488
-            }
+            },
+    "android":  {
+                    "page":  "https://drive.google.com/file/d/1uMEb7W1CtGoBP1Q3s21jvIvmFRER0S98/view?usp=sharing"
+                }
 }
