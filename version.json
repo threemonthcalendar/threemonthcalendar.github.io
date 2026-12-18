@@ -1,16 +1,16 @@
 {
-    "version":  "1.46.21",
+    "version":  "1.46.22",
     "date":  "2026-12-19",
-    "notes":  "版本更新只剩一個按鈕：平常是「檢查更新」，有新版時變成「更新」",
+    "notes":  "記事可以「不指定日期」：像草稿一樣先記下來，列在「記事」分頁最上面，之後再排日期",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "76b71c416ff90e42f8466c04be860920fb57c071c48a7dbccc15424112c4be33",
+                "sha256":  "59e003f8d032fabd49dd8887eb27a0d5b8029ed02325a674cfc117e312395382",
                 "size":  160496
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "0f139ae2175e67ba9de6feab5881c08110852743b3201585148e5b538839ebd8",
-                "size":  1471488
+                "sha256":  "73a0b706b07402e68d447056b2fa280cce158547da13d56d43b2dd515d85864a",
+                "size":  1472512
             },
     "android":  {
                     "page":  "https://drive.google.com/file/d/1zakl_vbw4UFSthoaEDYM0_iSQGkvid04/view?usp=sharing"
