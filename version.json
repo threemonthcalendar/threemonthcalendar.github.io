@@ -1,15 +1,15 @@
 {
-    "version":  "1.46.7",
+    "version":  "1.46.9",
     "date":  "2026-12-18",
-    "notes":  "新增「日記」分頁：心情、心情小語、照片（拍照、相簿、電腦 WebCam），可以用手指翻頁、放大成整本書；密碼加密＋救援碼，閒置或切到背景自動上鎖；「分享到…」可挑常用的 App。",
+    "notes":  "日記一天可以寫好幾篇；「＋」永遠是空白的新一篇，可以補寫以前、預存以後",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "a630ca6dabc03e08cc21deca3457b2141ca5d8d166bc11309cfeaea024b233ae",
+                "sha256":  "bf88bf2b0e6eb8d628e003ae9f302ae4791d97dec66b176d0d762c827c9dca41",
                 "size":  197427
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "1c04594fb42dd1f2e89ad40655f427d766cc67d40d6b0c1d9d6b323dc461cfb1",
-                "size":  1593856
+                "sha256":  "27a03def15b231f55a5e545c1b1b7f2b8ecc5d9f39c86c388ed1081aaa8885ab",
+                "size":  1595904
             }
 }
