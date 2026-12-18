@@ -1,15 +1,15 @@
 {
-    "version":  "1.44.6",
+    "version":  "1.44.7",
     "date":  "2026-12-18",
-    "notes":  "設定也會雲端同步（一週從哪天開始、12／24 小時制、農曆、外觀、天氣地區等），換裝置不用再重設。鬧鐘：按哪個鬧鐘，設定就接在它下面打開；分頁和標題旁顯示下一個鬧鐘的倒數（這台沒有時用灰色顯示別台的）。記事、記帳視窗右上角有 ✕，有修改會先問要不要儲存。「助理」改名「清單」。（還沒裝 1.43 以上的請到下載頁用受邀的 email 登入、手動下載安裝一次；之後按「立即更新」就會自己更新）",
+    "notes":  "記事的提醒、待辦的鬧鐘也能選「在哪裡響」（有兩台以上裝置時，在編輯視窗裡選），例如只讓手機響、電腦不響。（還沒裝 1.43 以上的請到下載頁用受邀的 email 登入、手動下載安裝一次；之後按「立即更新」就會自己更新）",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "ab67a57338ff7e0ea170521d0750cd49e4526c4b4c95cc132366dc27cc0550ce",
+                "sha256":  "cc27c8e938dbbe586af186443ed786532772dd87cc3d3acbc744a2c60bec134f",
                 "size":  164659
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "045ef98ce7a8cce4791dfb37fe38b5629b43aa7c9d0600816583a4114ef533f5",
-                "size":  1501184
+                "sha256":  "2c7ca8d36b64f9807226c6d0628ae08703854cfbbf9a2aca98f53875cd32ffdb",
+                "size":  1503744
             }
 }
