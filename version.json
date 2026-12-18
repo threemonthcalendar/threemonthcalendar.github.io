@@ -1,15 +1,15 @@
 {
-    "version":  "1.46.20",
+    "version":  "1.46.21",
     "date":  "2026-12-19",
-    "notes":  "Android「設定 → 版本更新」多了「下載最新版」按鈕；程式更精簡（去掉註解、壓縮）",
+    "notes":  "版本更新只剩一個按鈕：平常是「檢查更新」，有新版時變成「更新」",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "9b43d432c2e3c9726d252b0b208714892b6256174ee01ecb46071d06f338460e",
+                "sha256":  "76b71c416ff90e42f8466c04be860920fb57c071c48a7dbccc15424112c4be33",
                 "size":  160496
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "6d75cd850983e37d1303e5aa21dd8c05b3de427acee2483e749b522c20576f08",
+                "sha256":  "0f139ae2175e67ba9de6feab5881c08110852743b3201585148e5b538839ebd8",
                 "size":  1471488
             },
     "android":  {
