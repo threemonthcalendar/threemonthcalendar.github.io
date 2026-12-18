@@ -2,11 +2,6 @@
     "version":  "1.46.17",
     "date":  "2026-12-19",
     "notes":  "Android 不再在背景自己安裝新版（避免被 Google Play 安全防護誤判）；有新版時按「立即更新」",
-    "apk":  {
-                "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "c03391e88a1fb1d8eee098b447e9df9eaf466d1bf757ac530a37f5a24f44c208",
-                "size":  197427
-            },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
                 "sha256":  "81e0e1b86f2cdd3e60d5137f6607d5f70500483b6d6091e9632bea93c0c8bfff",
