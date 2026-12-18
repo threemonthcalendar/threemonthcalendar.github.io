@@ -1,15 +1,15 @@
 {
-    "version":  "1.46.12",
+    "version":  "1.46.13",
     "date":  "2026-12-18",
-    "notes":  "手機橫放看日記：改成一頁，照片放在文字右邊",
+    "notes":  "Android 在背景也會自動更新（不用打開月曆）",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "8f5c13c1a70606552959896a71f2033b75c094ddf997ba9bb4a1db1255aaa10b",
+                "sha256":  "5509b7c5ff5dd87a8d0cb83ebaa38acf3b9b8f1fd64db975e6b97a964c7f2109",
                 "size":  197427
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "dc8629c3501c0b881f119029a47565067a382a630c784df44b45727071fc7f59",
-                "size":  1591296
+                "sha256":  "82626cf4a1d429328624c9b6cf9f4198a98f400db0264c90bac54e3e1a8d560e",
+                "size":  1591808
             }
 }
