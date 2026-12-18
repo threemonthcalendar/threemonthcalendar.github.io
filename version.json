@@ -1,15 +1,15 @@
 {
-    "version":  "1.46.11",
+    "version":  "1.46.12",
     "date":  "2026-12-18",
-    "notes":  "行事曆 .ics 匯入／匯出支援 Google、Outlook、Apple，並加上「📖 操作教學」",
+    "notes":  "手機橫放看日記：改成一頁，照片放在文字右邊",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "952b9798b2d2fd14d8e32036e4226ba764224654b63c761750a654eab6a128d2",
+                "sha256":  "8f5c13c1a70606552959896a71f2033b75c094ddf997ba9bb4a1db1255aaa10b",
                 "size":  197427
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "8c0a7770a3d92a33c3454591604a3499e3ddd5a42eadf9a4a6e46892a77215c8",
-                "size":  1590272
+                "sha256":  "dc8629c3501c0b881f119029a47565067a382a630c784df44b45727071fc7f59",
+                "size":  1591296
             }
 }
