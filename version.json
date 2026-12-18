@@ -1,15 +1,15 @@
 {
-    "version":  "1.46.13",
+    "version":  "1.46.15",
     "date":  "2026-12-18",
-    "notes":  "Android 在背景也會自動更新（不用打開月曆）",
+    "notes":  "手機、平板打開編輯不再自動跳鍵盤；iPhone 不再把畫面放大；Android 可以一鍵允許背景安裝新版",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "5509b7c5ff5dd87a8d0cb83ebaa38acf3b9b8f1fd64db975e6b97a964c7f2109",
-                "size":  197427
+                "sha256":  "50882e7ffe436b422669b2901cececc1f50fd80d6d02871abfb13e6f37cbeb45",
+                "size":  201523
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "82626cf4a1d429328624c9b6cf9f4198a98f400db0264c90bac54e3e1a8d560e",
-                "size":  1591808
+                "sha256":  "65d5b06cc335e1be6decb566eb0395f2ed1a04e735935e4df41b69fa92f83abc",
+                "size":  1593856
             }
 }
