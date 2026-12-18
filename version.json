@@ -1,15 +1,15 @@
 {
-    "version":  "1.45.0",
+    "version":  "1.46.7",
     "date":  "2026-12-18",
-    "notes":  "自動更新：有新版時，趁你沒在使用的時候自動換新（電腦縮小或閒置時、手機退到背景時），不用再記得按更新；換新後會告訴你這版改了什麼。可在「設定 → 自動更新」關掉。（這次請再按一次「立即更新」，之後就全部自動）",
+    "notes":  "新增「日記」分頁：心情、心情小語、照片（拍照、相簿、電腦 WebCam），可以用手指翻頁、放大成整本書；密碼加密＋救援碼，閒置或切到背景自動上鎖；「分享到…」可挑常用的 App。",
     "apk":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.apk",
-                "sha256":  "3167039f9898afccc4a8a3e43ef6c6a23e069be4881a7e159a3a48fd16031e8a",
-                "size":  168755
+                "sha256":  "a630ca6dabc03e08cc21deca3457b2141ca5d8d166bc11309cfeaea024b233ae",
+                "size":  197427
             },
     "exe":  {
                 "url":  "https://three-month-calendar.pages.dev/download/three-month-calendar.exe",
-                "sha256":  "e2d5b797b3c347aa2e7b529f364c6345da4bbea69b3b5405447fba71ed7fedbc",
-                "size":  1512960
+                "sha256":  "1c04594fb42dd1f2e89ad40655f427d766cc67d40d6b0c1d9d6b323dc461cfb1",
+                "size":  1593856
             }
 }
